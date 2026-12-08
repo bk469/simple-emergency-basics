@@ -1267,3 +1267,8 @@ main { padding-bottom: 72px; }
 .fm-note { margin-top: var(--space-5); padding: var(--space-4); background: var(--color-surface); border-radius: var(--radius-sm, 8px); font-size: var(--text-sm); }
 @media (max-width: 760px) { .first-morning { margin-inline: var(--space-4); } }
 @media print { .first-morning { break-inside: avoid; } }
+
+.help-now-button { display: inline-flex; align-items: center; min-height: 44px; display: flex; width: fit-content; margin: 8px 0 12px; padding: 8px 16px; border-radius: 999px; background: #b42318; color: #fff; font-weight: 800; letter-spacing: .03em; text-decoration: none; }
+.help-now-button:hover, .help-now-button:focus-visible { background: #8f1c13; color: #fff; }
+.reviewed-note { margin-top: 16px; color: var(--color-muted); font-size: var(--text-sm); }
+@media print { .help-now-button { display: none !important; } }
